@@ -1,0 +1,3 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <ItemGroup><ProjectReference Include="../Slideshow.Core/Slideshow.Core.csproj" /></ItemGroup>
+</Project>
